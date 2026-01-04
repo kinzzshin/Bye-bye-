@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bye, bye!</title>
+
+<style>
+/* ---------------- GENERAL ---------------- */
+body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: 'Georgia', serif;
+    overflow-x: hidden;
+}
+
+/* ---------------- TELÓN LATERAL ---------------- */
+.curtain {
+    position: fixed;
+    top: 0;
+    width: 130px;
+    height: 100vh;
+    background: repeating-linear-gradient(
+        90deg,
+        #5a0000,
+        #8b0000 15px,
+        #5a0000 30px
+    );
+    z-index: 20;
+}
+
+.curtain.left { left: 0; }
+.curtain.right { right: 0; }
+
+/* ---------------- TELÓN FINAL ---------------- */
+.final-curtain {
+    position: fixed;
+    top: 0;
+    width: 50%;
+    height: 100vh;
+    background: repeating-linear-gradient(
+        90deg,
+        #5a0000,
+        #8b0000 20px,
+        #5a0000 40px
+    );
+    z-index: 50;
+    transition: transform 3s ease-in-out;
+}
+
+.final-curtain.left {
+    left: 0;
+    transform: translateX(-100%);
+}
+
+.final-curtain.right {
+    right: 0;
+    transform: translateX(100%);
+}
+
+body.end .final-curtain.left { transform: translateX(0); }
+body.end .final-curtain.right { transform: translateX(0); }
+
+/* ---------------- INTRO DISNEY ---------------- */
+.intro {
+    height: 100vh;
+    background: radial-gradient(circle at center, #7b1c1c, #2b0000);
+    overflow: hidden;
+    position: relative;
+}
+
+.credits {
+    position: absolute;
+    bottom: -100%;
+    width: 100%;
+    text-align: center;
+    animation: scrollCredits 28s linear forwards;
+}
+
+.credits h1 {
+    font-size: 3.2rem;
+    color: #f4d27a;
+    text-shadow: 3px 3px #5c3a00;
+    margin: 20px 0;
+}
+
+.credits p {
+    font-size: 1.3rem;
+    color: #f7e7b0;
+    margin: 8px 0;
+}
+
+@keyframes scrollCredits {
+    from { bottom: -100%; }
+    to { bottom: 120%; }
+}
+
+/* ---------------- CARTA ---------------- */
+.letter {
+    max-width: 700px;
+    margin: 160px auto;
+    padding: 50px;
+    background: rgba(0,0,0,0.75);
+    border: 2px solid #444;
+    line-height: 2rem;
+    font-size: 1.1rem;
+}
+
+/* ---------------- THE END ---------------- */
+.end-screen {
+    height: 100vh;
+    position: relative;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.rings {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 60px #111,
+        0 0 0 120px #1b1b1b,
+        0 0 0 180px #222,
+        0 0 0 240px #2a2a2a;
+}
+
+.end-text {
+    font-size: 4rem;
+    font-family: 'Times New Roman', cursive;
+    z-index: 5;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TELONES -->
+<div class="curtain left"></div>
+<div class="curtain right"></div>
+
+<div class="final-curtain left"></div>
+<div class="final-curtain right"></div>
+
+<!-- INTRO -->
+<section class="intro">
+    <div class="credits">
+        
+        <h1>Aldo & Diana presentan</h1>
+        <p><em>“Bye, bye!”</em></p>
+        <br>
+        <p>Producido por</p>
+        <p>Aldo Omar Ayala Peñaloza</p>
+        <p>y</p>
+        <p>Diana Laura Arredondo Hernández</p>
+        <br>
+        <p>19/08/2023 – 05/01/2026</p>
+    </div>
+</section>
+
+<!-- CARTA -->
+<section class="letter">
+
+<!-- =========================
+     AQUÍ ESCRIBE LA CARTA
+     ========================= -->
+
+<p>
+Hola Dianita, me hubiera gustado no tener que escribir esta carta el dia de hoy, pero simplemente las cosas no se dieron tal como nos hubiese gustado que pasaran,
+siento que es necesario que te haga esta carta, no dire mucho de mi opinión, eso te lo diré en persona, en esta carta quiero abarcar muchos de los temas que pasamos, 
+ya con la mentalidad que tengo el día de hoy y sabiendo que la respuesta a la pregunta "seremos novio o nadota" pues si fue "nadota" JAHSHEFAUD.
+
+Para empezar, volvamos a ese día donde te vi por primera vez, te vi con tu sudadera de Nirvana lo cual me hizo saber que no eras como nadie en esta escuela, tu antiguo 
+delineado que muchos llamaban "exagerado" pero que para mi te hacía ver hermosa, tu rostro fruncido por que tenías calor y estabas sentada a medio pasto en el sol, 
+los arboles detras de ti se movian poco por la falta de viento, no se si fue el contexto floral detras tuyo, o la poca briza que movia tu cabello, o si estaba medio loco
+por el calor, pero en ese momento... caí enamorado de ti, me pareciste la niña más linda de todo el colegio, tu cuerpo, tu piel, tu pelo, tu maquillaje y hasta la forma
+con la que hablabas con Karen me ponian tan mal y lo unico que pude pensar fue "es demasiado bonita para mi", quizá tuve razón jsjsjs, si en ese momento me hubieran dicho
+todo lo que iba a pasar si intentaba todo contigo... los besos, las lagrimas, las peleas, todo, aun así habría echo todo de nuevo para poder conocerte de la manera en que
+lo hago el día de hoy.
+
+A los dias, me enteré que estabas ya quedando con Don pendejo y en ese momento no sentí nada, fue como "tiene sentido, ambos parecen hacer buena pareja", y no seguí intentando
+nada más allá de ser tu amigo, incluso en la salida donde estuvimos los 2 de mal tercio, no sentí más allá de amistad por ti, aun que si me puse nervioso de estar solo
+contigo cuando alfredo y karen llegaron tarde LISFJLSLFE, los años pasaron y ese malvado dia donde me abrazaste diferente al resto de los dias... volví a sentir las mismas
+mariposas que sentí la primera vez que te vi, sentí una conección extraña, como si algo me dijera "conquistala campeon", y si, comencé a decirles a todos que empecé a sentir
+cosas por ti y solamente obtuve 2 respuestas, "No le gustas" y "que ella no era novia de Jostin?", decidí parar pero como Karen y sus cosas comenzo a decir que preguntaste por mi
+y que estabas dispuesta a conocerme de esa manera, practicamente oí "si le gustas, coyeye coyeye" y pasó lo que pasó.
+
+Meses despues, por ahí de junio, por fin dejaste de verme como un simple amigo y de verdad comenzamos a quedar, pero, ya estabas en Morelia NSASDDNSDKKA, el día que me dijiste
+que te irías a morelia, te lo juro que lloré en tu pecho y no te diste cuenta, ese día estuve debastado y por eso estaba tan aferrado a las 1000 despedidas que tuvimos,
+la despedida grupal que hiciste, fue en la que más lloré, casi choco por tener los ojos llorosos y no ver un carro, fue de las primeras veces que charlamos de algo más fuerte
+que los besos, ahora hacemos eso casi en todas las salidas pero bueno AJJIAJSAJ, en estos meses donde te fuiste a morelia, ya habiamos dado por echo que lo nuestro habría
+acabado, quizá debimos haberlo dejado ahí y ahora ya estariamos mejor ambos, pero tu necesitabas a alguien para no sentirte sola en una cuidad de gente nueva y distinta
+y yo necesitaba más de ti, no me arrepiento de haber dejado las cosas hasta ahí por que las mejores salidas y momentos que pasamos despúes fueron despues de todo esto, 
+dijiste "iremos viendo como se dan las cosas" y pues las cosas si mejoraron pero quiza tu necesitabas más que mejorar para que algo pasara realmente.
+
+claro que me duele tener que decirte adiós, pero sé que es lo mejor para ti; y se que dirás "es lo mejor para ambos" pero siento que mi presencia en tu vida solo te será una
+distracción de lo que tu sueñas y sabes que quieres. Eres la niña más linda, inteligente y madura que eh conocido, sabes exactamente lo que quieres, como lo quieres, cuando
+lo quieres y en donde lo quieres, en cambio, mi futuro aun sigue en duda, mi camino es moldeable y adaptable, osea, inestable, mi vida se basa en complacer a otros en casi todos
+los aspectos, casi no hago cosas por mi, mereces un hombre seguro, independiente y capaz de llevar el liderazgo en su propia vida, alguien que no sienta miedo todo el tiempo,
+que no te sientas en la necesidad de explicarle nada por que confia en ti, y con esto no digo que yo no pueda ser ese hombre en el futuro, pero no soy ese hombre ahora, Eres
+demasiado para mi, pero yo también soy demasiado para ti, doy demasiado que aveces se te cae de las manos, necesito de cariño constante asi como tambien lo doy todo el tiempo
+no me molesta dar y no recibir lo mismo, pero con el tiempo te cansa y aburre, es desgastante y reclamar solo te hará ver mal a ti, si te preguntas, por que dije que no era lo 
+mejor para mi es por que el echo de que seas tan segura de lo que quieres y que tengas un futuro fijo me daba estabilidad, sabía a que ir, donde ir, como ir y cuando ir, mi futuro
+se basaba en hacer mis estudios cerca a ti, vivir cercas de ti, pasar mi futuro contigo, ahora tengo que repensar todo y ver de nuevo que cosas quiero en mi vida y que cosas no quiero 
+de nuevo en ella, pero de cierta manera, eso tambíen te lo debo a ti.
+
+todas las cosas que vivimos no fueron en vano, no me arrepiento de haberte dado mi tiempo, mi pacienia, mi dinero ni mucho menos una muestra de mi amor, claro que habría estado
+muy lindo que todo habría sido reciproco, que las cosas salieran como lo planea y pasar la vida juntos, pero como dije, no fuimos compatibles aun que eso nos duela y nos haga sentir
+tan mal, pero al final de cuentas, juntarnos por que nos sentimos mal es juntarnos por lastima y pena, eso no es amor. El amor es algo tan hermoso cuando ambos lo sienten de la misma manera,
+no es algo que dudes o te esfuerces por conseguir, es genuino y se da en poco tiempo si no es que al instante y claramente tu y yo no tuvimos eso.
+
+Con todo esto, solo quiero llegar a que todo lo que nos pasó, lo que vivimos, los chistes que hicimos, las risas y hasta las lagrimas que soltamos, todo eso, fue una de las experiencias
+más bonitas de mi vida, puedo decir que no quedé con las ganas de nada, cada una de las cosas que siempre quice hacer contigo las hice, no me llevo ningún remordimiento más allá
+de lo que las personas piensan de ti ahora y lo que puedan pensar después de decirles que tu y yo ya solo somos amigos, pero espero que estés de acuerdo con que lo que digan, 
+piensen o hagan, me valen completamente verga, eres hermosa, eres madura, eres lista, eres amable, no eres cruel, eres sincera, no eres mala persona y jamás sentiré rencor contra tuya,
+aun que no significa que sepa que hiciste cosas que me hicieron daño, pero que sepas que si tus acciones me hubieran echo daño real y fuerte me habria ido hace meses.
+
+
+
+Ya solo quiero decirte que te amé cada segundo de nuestra relación, te amo ahora y me costará no hacerlo por mucho tiempo, fuiste mejor que Melissa asi que eso te da puntos a favor
+DJEAFELLAJDLJDKAS, cuidate mucho, te di todas estas cartas en digital para que puedas releerlas cuando quieras y que sepas que literalmente cualquiera podria hayarlas por que son paginas webs
+publicas JAJAJAJAJ, asi que, mmm, esperemos no lo hagan, por que están escritas con todo el amor y dolor de mi corazón, espero puedas encontras a alguien que te de toda la 
+seguridad que no te pude dar, que tenga cada uno de los estandares que te gustan y los nuevos que dejé en ti, no te conformes jamás con menos a lo que te daba en cada salida,
+no te conformes con una simple rosa cuando yo te daba sorpresas de más de 1k, no te conformes con un jugo del Oxxo por que te llevé a los restaurantes mas buenos, no te conformes
+con andar a pata por yo te traia en un coche con clima, todo jodido pero tu entiendes; y por favor, no te conformes con un maldito estupido con Laila... bye, bye, hermosa. </p>
+
+</section>
+
+<!-- FINAL -->
+<section class="end-screen" id="theEnd">
+    <div class="rings"></div>
+    <div class="end-text">The End</div>
+</section>
+
+<script>
+window.addEventListener('scroll', () => {
+    const end = document.getElementById('theEnd');
+    const rect = end.getBoundingClientRect();
+    if (rect.top < window.innerHeight / 2) {
+        document.body.classList.add('end');
+    }
+});
+</script>
+
+</body>
+</html>
